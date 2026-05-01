@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../RajeshAcademyApi.Tests/RajeshAcademyApi.Tests.csproj" />
+  <Project Path="RajeshAcademyApi.csproj" />
+</Solution>
